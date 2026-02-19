@@ -1,0 +1,6 @@
+{
+  "ExcludedVar": [
+    "PHIS",
+    "LANDFRAC",
+  ]
+}

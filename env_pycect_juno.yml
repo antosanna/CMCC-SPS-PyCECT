@@ -1,0 +1,13 @@
+---
+name: env_pycect
+channels:
+  - conda-forge
+
+dependencies:
+  # Multi language support:
+  - python>=3.6
+  - numpy 
+  - netcdf4=*=*mpi* 
+  - scipy
+  - mpi4py=*=*mpich*
+  - mpich=4.*=*external*
